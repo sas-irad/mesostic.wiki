@@ -3,14 +3,14 @@ The Javascript Mesostomatic Poem Generator is a project sprint run on the aftern
 # Agenda
 * Introductions and Food
 * Scope of the Project
+* Setting up GitHub accounts etc.
 * Breakdown the project into possible task groups
 
-> * Parsing
+> * Writing Parser
 * Testing
 * HTML and CSS
+* Converting Parsed Text to HTML
 * PHP backend for web crawling?
 
-
-* Possible Decisions
-* Decide on static or dynamic form fields
-
+* Group Decisions
+> * How to use 3rd Prty 
