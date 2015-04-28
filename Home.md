@@ -26,9 +26,9 @@ The Javascript Mesostomatic Poem Generator is a project sprint run by the Univer
 
 Git commands
 
-git pull --rebase (get updates)
-git add (stage your changes)
-git commit (commits your changes to your local git)
-git push (pushes your changes to github)
+* git pull --rebase (get updates)
+* git add (stage your changes)
+* git commit (commits your changes to your local git)
+* git push (pushes your changes to github)
 
 
