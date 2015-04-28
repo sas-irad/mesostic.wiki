@@ -1,4 +1,4 @@
-The Javascript Mesostomatic Poem Generator is a project sprint run on the afternoon of April 28th, 2015. 
+The Javascript Mesostomatic Poem Generator is a project sprint run by the University of Pennsylvania School of Arts and Sciences on the afternoon of April 28th, 2015. 
 
 # Agenda
 * Introductions and Food
