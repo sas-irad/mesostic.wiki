@@ -2,5 +2,9 @@ The Javascript Mesostomatic Poem Generator is a project sprint run on the aftern
 
 # Agenda
 * Introductions and Food
-* Introduction of the Scope of the Project
-* 
+* Scope of the Project
+* Breakdown the project into tasks
+** HT
+* Possible Decisions
+** Decide on static or dynamic form fields
+
