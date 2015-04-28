@@ -5,7 +5,7 @@ The Javascript Mesostomatic Poem Generator is a project sprint run on the aftern
 * Review Agenda
 * Scope/Goals of the Project
 * What is a mesostomatic: Definitions and Functionality
-* Review Existing Sites
+* Review Existing Sites <http://mesostics.sas.upenn.edu/> , <http://vyh.pythonanywhere.com/psmeso/>
 * Group Technical Decisions/Discussion
 
 > * Methodology for using GitHub
